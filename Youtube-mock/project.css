@@ -1,0 +1,82 @@
+body{
+    box-sizing: border-box;margin: 0%;padding: 0%;font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;color: #111;
+}
+.topbar{
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-bottom: 1px solid #e6e6e6;
+    background: #fff;
+    
+}
+.right{
+    margin-right: 30px;
+    gap: 20px;
+}
+.main-container{
+    display: flex;
+}
+.sidebar{
+    width: 200px;
+    background: #fff;
+    border-right:1px solid #e6e6e6 ;
+    height:calc(100vh-56px) ;
+    position:sticky;
+    top: 40px;
+}
+.sidebar a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: #111;
+    font-size: 14px;
+    
+}
+.sidebar a:hover{
+    background: color white;
+}
+.sidebar hr {
+    margin: 10px;
+}
+.video-section{
+   flex: 1;
+    background-color: #f9f9f9;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:40px
+}
+.video-card{
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgb(0,0,0,1);
+    overflow: hidden;
+}
+.video-card img{
+    width: 350px;
+    height: auto;
+}
+.video-card h4{
+    font-size: 18px;
+    margin: 10px;
+    color: #000;
+
+}
+.video-card p{
+     font-size: 12px;
+    margin: 10px;
+    color: #606060;;
+    
+}
+.subscriced{
+    font-size:large;
+    border: 1px solid black;
+    display: inline;
+    padding: 2px;
+    background-color: #000;
+    color:white;
+    border-radius: 5px;
+}
